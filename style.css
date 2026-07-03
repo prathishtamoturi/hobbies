@@ -1,0 +1,7 @@
+body{
+    background-color: rgb(247, 213, 219);
+}
+.hobby-card:hover{
+    transform: scale(1.03);
+    box-shadow: 0px 4px 10px gray;
+}
